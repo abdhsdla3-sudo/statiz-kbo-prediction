@@ -1,0 +1,8 @@
+{
+  "project_dir": "..",
+  "data_dir": "../data_full",
+  "conda_python": "../../.venv/Scripts/python.exe",
+  "credentials_path": "../config/statiz_credentials.json",
+  "manifest_path": "../data_full/model_outputs/enhanced_v1/enhanced_manifest.json",
+  "sleep_seconds": 0.5
+}
