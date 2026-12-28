@@ -1,5 +1,6 @@
 # Public release: only reviewed source and documentation may be tracked.
 *
+!/.github/
 !/Codex코드/
 !/초기노트북코드/
 !/docs/
@@ -18,6 +19,9 @@
 !/statiz_predict_v2_api_code_minimal/config/
 !/.gitattributes
 !/.gitignore
+!/.github/pull_request_template.md
+!/AGENTS.md
+!/CONTRIBUTING.md
 !/Codex코드/build_training_base.py
 !/Codex코드/collect_raw_data.py
 !/Codex코드/expand_roster_pool.py
