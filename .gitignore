@@ -1,6 +1,7 @@
 # Public release: only reviewed source and documentation may be tracked.
 *
 !/Codex코드/
+!/초기노트북코드/
 !/docs/
 !/scripts/
 !/statiz_predict_v1/
@@ -25,6 +26,17 @@
 !/Codex코드/statiz_api_client.py
 !/Codex코드/train_baseline_models.py
 !/Codex코드/train_selected_baseline.py
+!/초기노트북코드/2.py
+!/초기노트북코드/PlayerStats.py
+!/초기노트북코드/Statiz_V2.1.py
+!/초기노트북코드/merge_statiz_workflow.py
+!/초기노트북코드/player_code.py
+!/초기노트북코드/statiz.py
+!/초기노트북코드/statiz_baseball_prediction.py
+!/초기노트북코드/statiz_live_feature_pipeline_notebook.py
+!/초기노트북코드/statiz_model_training.py
+!/초기노트북코드/statiz_model_training_today_only.py
+!/초기노트북코드/팀_성적_파일.py
 !/README.md
 !/docs/PUBLICATION.md
 !/docs/RUNNING.md
@@ -37,6 +49,7 @@
 !/statiz_predict_v1.1/statiz_hybrid_model_pipeline.py
 !/statiz_predict_v1.1/statiz_live_feature_pipeline.py
 !/statiz_predict_v1.1/statiz_model_pipeline.py
+!/statiz_predict_v1.1/statiz_prediction_automation.py
 !/statiz_predict_v1.1/statiz_project_paths.py
 !/statiz_predict_v1/kbo_matchup_model.py
 !/statiz_predict_v1/preseason_baseline.py
