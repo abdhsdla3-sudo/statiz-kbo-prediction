@@ -4,7 +4,10 @@
 !/Codex코드/
 !/초기노트북코드/
 !/docs/
+!/model_2026/
 !/scripts/
+!/statiz0517/
+!/statiz0517/config/
 !/statiz_predict_v1/
 !/statiz_predict_v1.1/
 !/statiz_predict_v2/
@@ -26,6 +29,7 @@
 !/Codex코드/collect_raw_data.py
 !/Codex코드/expand_roster_pool.py
 !/Codex코드/predict_game_day.py
+!/Codex코드/retrain_snapshot_model.py
 !/Codex코드/run_v2_ablations.py
 !/Codex코드/statiz_api_client.py
 !/Codex코드/train_baseline_models.py
@@ -44,8 +48,19 @@
 !/README.md
 !/docs/PUBLICATION.md
 !/docs/RUNNING.md
+!/model_2026/model_2026_utils.py
+!/model_2026/model_2026_window.py
+!/model_2026/model_2026_workflow.py
 !/requirements.txt
 !/scripts/check_public_release.py
+!/statiz0517/collect_raw_data.py
+!/statiz0517/config/statiz_credentials.example.json
+!/statiz0517/recent_win_window_experiment.py
+!/statiz0517/statiz0517_compact_model.py
+!/statiz0517/statiz0517_compact_model_workflow.py
+!/statiz0517/statiz0517_data_update.py
+!/statiz0517/statiz_api_client.py
+!/statiz0517/submit_predictions.py
 !/statiz_predict_v1.1/kbo_matchup_model.py
 !/statiz_predict_v1.1/preseason_baseline.py
 !/statiz_predict_v1.1/statiz_api_client.py
@@ -97,6 +112,7 @@
 !/statiz_predict_v2/run_daily_enhanced_prediction.py
 !/statiz_predict_v2/run_dashboard_prediction.py
 !/statiz_predict_v2/statiz_api_client.py
+!/statiz_predict_v2/statiz_predict_v2_workflow.py
 !/statiz_predict_v2/submit_predictions.py
 !/statiz_predict_v2/train_enhanced_models.py
 !/statiz_predict_v2_api_code_minimal/build_training_base.py
