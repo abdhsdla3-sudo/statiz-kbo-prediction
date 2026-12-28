@@ -32,6 +32,7 @@ Statiz API를 이용해 KBO 경기 데이터를 수집하고, 경기 전 특징�
 | `statiz_predict_v1/` | 초기 모델 및 특징 파이프라인 |
 | `statiz_predict_v1.1/` | 초기 모델의 개선 버전 |
 | `Codex코드/` | 초기 데이터 수집 및 baseline 실험 코드 |
+| `초기노트북코드/` | 초기에 쓰던 노트북의 코드 셀을 그대로 옮긴 파일 (API 키·개인 경로·선수 명단 제외) |
 | `docs/` | 실행 방법, 자료 정리 및 데이터 제외 정책 |
 | `scripts/check_public_release.py` | 공개 파일·인코딩·금지 자료 검사 |
 
